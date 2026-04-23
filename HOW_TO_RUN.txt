@@ -1,0 +1,53 @@
+=======================================================
+  PM Internship Recommender — How to Run
+=======================================================
+
+STEP 1: Install dependencies
+  pip install -r requirements.txt
+
+STEP 2: (Optional) Set your Gemini API Key
+  Windows:   set GEMINI_API_KEY=your_key_here
+  Mac/Linux: export GEMINI_API_KEY=your_key_here
+
+STEP 3: Run the app (from this folder)
+  python app.py
+
+STEP 4: Open in browser
+  http://127.0.0.1:5000
+
+=======================================================
+  FIXES APPLIED IN THIS VERSION
+=======================================================
+
+1. FIXED: "internship.csv not found" error
+   - app.py now uses os.path to find CSV relative to itself,
+     so it works from any working directory.
+
+2. FIXED: Deprecated google.generativeai package
+   - Switched to the new `google-genai` SDK (google.genai).
+   - requirements.txt updated accordingly.
+
+3. FIXED: Only Maharashtra & Karnataka internships shown
+   - Location column had leading spaces (e.g. ' Delhi') that
+     prevented city→state mapping from working.
+   - Added .strip() on location values at load time.
+
+4. ADDED: 10 Extra Skills
+   - Power BI, Tableau, Google Ads, Cybersecurity,
+     Project Management, Data Visualization,
+     Cloud Computing, Blockchain, UI/UX Design, Excel
+
+5. ADDED: 10 New Internship rows in internship.csv
+   - Covering: Delhi, Kolkata, Jaipur, Chandigarh, Lucknow,
+     Ahmedabad, Patna, Bhubaneswar, Kochi, Guwahati
+   - Skills used: all 10 new skills above
+
+6. STATES SUPPORTED (29 states/regions):
+   Karnataka, Maharashtra, Delhi, Haryana, Telangana,
+   Tamil Nadu, West Bengal, Gujarat, Rajasthan,
+   Uttar Pradesh, Chandigarh, Madhya Pradesh, Bihar,
+   Odisha, Kerala, Goa, Uttarakhand, Jharkhand, Assam,
+   Chhattisgarh, Himachal Pradesh, Jammu & Kashmir,
+   Andhra Pradesh + Remote + Pan India
+
+=======================================================
