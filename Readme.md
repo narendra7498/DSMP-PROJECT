@@ -4,13 +4,11 @@
 
 **Team NOVAS**
 **Members:**
-
-* Asif Qamar
-* Fatima Aslam
-* Aryan Jha
-* Souvik Majee
-* Avik Ghosh
-* Prerna Priya
+*Narendra Harale
+*Jay Jagatap
+*Ganesh Khadke 
+*Omkar Kamate
+*Samarth Kharat
 
 ---
 
