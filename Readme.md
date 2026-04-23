@@ -1,9 +1,10 @@
 # AI-Based Internship Recommendation Engine for PM Internship Scheme
 
-### Smart India Hackathon (SIH) 2025
 
 **Team NOVAS**
 **Members:**
+
+
 *Narendra Harale
 *Jay Jagatap
 *Ganesh Khadke 
